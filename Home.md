@@ -5,7 +5,7 @@ It builds on UtilityCraft’s core mechanics by introducing new generators, mach
 
 This wiki serves as the official documentation hub for Energy Amplified, covering everything from basic generators to detailed farms.
 
-## [Blocks](#blocks)
+## Blocks
 
 Energy Amplified adds a variety of new blocks that interact with UtilityCraft’s energy system, including generators, amplifiers, machines, and new compressed blocks which includes:
 
