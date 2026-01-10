@@ -14,7 +14,7 @@ Energy Amplified adds a variety of new blocks that interact with UtilityCraft’
 * [New Blocks]()
 
 **See all blocks here:**
-[[Blocks](https://chatgpt.com/c/Blocks)]
+[[Blocks](https://github.com/AtomicGaming352/UtilityCraft-Energy-Amplified/wiki/Blocks)]
 
 ---
 
