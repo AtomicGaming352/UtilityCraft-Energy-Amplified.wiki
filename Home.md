@@ -1,5 +1,8 @@
 # Energy Amplified
 
+> [!Note]
+> This is still a WIP, things are subjected to change.
+
 **Energy Amplified** is an expansion addon for **UtilityCraft** that focuses heavily on heavy energy generation for the most part.
 It builds on UtilityCraft’s core mechanics by introducing new generators, machines, blocks, and items designed to give players choices on what generators they'd want to use by providing efficient machines for item production that gives DE, and scalability in their energy networks.
 
@@ -23,9 +26,6 @@ The addon also introduces new items used for crafting, upgrades, and interaction
 * [Compost]()
 * [Biowaste]()
 
-**See all items here:**
-[[Items](https://chatgpt.com/c/Items)]
-
 ---
 
 ## Releases & Updates
@@ -33,7 +33,7 @@ The addon also introduces new items used for crafting, upgrades, and interaction
 Looking for changelogs, version history, or information about new features and fixes?
 
 **View releases here:**
-[[Releases](https://chatgpt.com/c/Releases)]
+[[Releases](https://github.com/AtomicGaming352/UtilityCraft-Energy-Amplified/releases)]
 
 ---
 
