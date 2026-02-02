@@ -9,17 +9,24 @@ As of right now the current generators are:
       
          |Item | DE output |
          | :--- | :-------: |
-         | Carrots | 60 DE |
-         |leaves | 400 DE|
-         |vines| 300 DE |
+         | Carrots | 1600 DE |
+         |Moss block | 1800 DE|
+         |vines| 1200 DE |
          |[biomass](https://github.com/AtomicGaming352/UtilityCraft-Energy-Amplified/wiki/biomass)| 32 kDE |
+
+     - [Click to see all the fuels in the Bio Generator](github.com/biogenerator)
+
 ## Biowaster
    - Utilizes waste materials to generate DE 
       - Examples for these materials are:
 
          |Item | DE output |
          | :--- | :-------: |
-         | Rotten flesh | 60 DE |
-         |Leaf litter | 400 DE|
-         |[Biowaste](https://github.com/AtomicGaming352/UtilityCraft-Energy-Amplified/wiki/biowaste)| 300 DE |
+         | Rotten flesh | 7200 DE |
+         |Leaf litter | 1600 DE|
+         |[Biowaste](https://github.com/AtomicGaming352/UtilityCraft-Energy-Amplified/wiki/biowaste)| 8000 DE |
          |[Compost](https://github.com/AtomicGaming352/UtilityCraft-Energy-Amplified/wiki/compost)| 32 kDE |
+
+      - [Click to see all the fuels in the Bio Generator](github.com/biogenerator)
+
+## Modern Solar Panels (T2 Panels)
