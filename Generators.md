@@ -6,12 +6,13 @@ As of right now the current generators are:
 ## Bio Generator
    - Utilizes organic materials to generate DE
       - example materials are: 
-      |Item|DE output|
-      |:---|:-------:|
-      |carrots| 60 DE|
-      |leaves | 400 DE|
-      |vines| 300 DE |
-      |[biomass](https://github.com/AtomicGaming352/UtilityCraft-Energy-Amplified/wiki/biomass)| 32 kDE |
+      
+         |Item | DE output |
+         | :--- | :-------: |
+         | Carrots | 60 DE |
+         |leaves | 400 DE|
+         |vines| 300 DE |
+         |[biomass](https://github.com/AtomicGaming352/UtilityCraft-Energy-Amplified/wiki/biomass)| 32 kDE |
 ## Biowaster
    - Utilizes waste materials to generate DE 
       - these materials include: carrots
